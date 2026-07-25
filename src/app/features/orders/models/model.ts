@@ -31,7 +31,7 @@ export class OrderFilter {
   direction?: string;
   page: number = 0;
   size: number = 10;
-  sort: string = `${OrderSortProperty.PLACE_AT},ASC`;
+  sort: string = `${OrderSortProperty.PLACED_AT},ASC`;
 
   status?: any;
   placedAtFrom?: Date;
@@ -109,7 +109,7 @@ export class OrderFilter {
 }
 
 export enum OrderSortProperty {
-  PLACE_AT = 'PLACE_AT',
+  PLACED_AT = 'PLACED_AT',
   PAID_AT = 'PAID_AT',
   CANCELED_AT = 'CANCELED_AT',
   STATUS = 'STATUS',

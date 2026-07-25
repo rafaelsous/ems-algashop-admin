@@ -1,8 +1,6 @@
-version: '3.8'
-
 services:
   admin-angular:
-    image: algashop/algashop-admin:dev
+    image: rafaelsousa86/algashop-admin:dev
     build:
       context: .
       dockerfile: development.Dockerfile

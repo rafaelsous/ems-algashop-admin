@@ -30,7 +30,7 @@ export function applySortParams(
 }
 
 export enum ProductSortProperty {
-    ADDED_AT = 'ADDED_AT',
+    CREATED_AT = 'CREATED_AT',
     SALE_PRICE = 'SALE_PRICE',
 }
 
@@ -77,7 +77,7 @@ export class ProductFilter {
     direction?: string;
     page: number = 0;
     size: number = 10;
-    sort: string = `${ProductSortProperty.ADDED_AT},ASC`;
+    sort: string = `${ProductSortProperty.CREATED_AT},ASC`;
 
     enabled?: boolean;
     inventoryStatus?: string;
@@ -183,7 +183,7 @@ export interface ProductModel {
     quantityInStock: number;
 
     //read only
-    addedAt: Date;
+    createdAt: Date;
     updatedAt: Date;
     inStock: boolean;
     discountPercentageRounded: number;

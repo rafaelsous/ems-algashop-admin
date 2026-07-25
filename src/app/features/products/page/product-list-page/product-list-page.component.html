@@ -38,7 +38,7 @@
                     <th>Discount percentage</th>
                     <th>Status</th>
                     <th>In stock</th>
-                    <th [pSortableColumn]="sortProperties.ADDED_AT">Creation date<p-sortIcon [field]="sortProperties.ADDED_AT"></p-sortIcon></th>
+                    <th [pSortableColumn]="sortProperties.CREATED_AT">Creation date<p-sortIcon [field]="sortProperties.CREATED_AT"></p-sortIcon></th>
                 </tr>
             </ng-template>
             <ng-template pTemplate="body" let-product>
@@ -74,7 +74,7 @@
                         <app-product-inventory-status-badge [inventoryStatus]="product.inStock"/>
                     </td>
                     <td>
-                        {{product.addedAt | date}}
+                        {{product.createdAt | date}}
                     </td>
                 </tr>
             </ng-template>
