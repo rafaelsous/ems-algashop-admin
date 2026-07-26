@@ -10,7 +10,7 @@ export class ApiService {
   constructor(private http: HttpClient) { }
 
   getProtectedApiResponse(): Observable<string> {
-    return this.http.get<any>('http://algashop-admin-gateway:9999/api/v1/products')
+    return this.http.get<any>('http://algashop-admin:9999/api/v1/products')
       .pipe(
         map(response => response.find((i: any) => i.type === 'iss').value),
         map(iss => '☁ API Success from ' + iss),
