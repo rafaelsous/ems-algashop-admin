@@ -129,7 +129,7 @@ export class DashboardDetailPageComponent implements OnInit {
     return `${date.getFullYear()}-${month}`;
   }
 
-  
+
   private loadOrders() {
     const requestId = ++this.ordersRequest;
 
@@ -160,7 +160,7 @@ export class DashboardDetailPageComponent implements OnInit {
   private recentSalesFilter(status: string): OrderFilter {
     const filter = new OrderFilter();
     filter.size = this.recordsPerPage;
-    filter.sort = `${OrderSortProperty.PLACE_AT},DESC`;
+    filter.sort = `${OrderSortProperty.PLACED_AT},DESC`;
     filter.status = status;
 
     if (this.showDashboardExtraCards) {
